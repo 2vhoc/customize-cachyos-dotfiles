@@ -1,6 +1,6 @@
 "use strict";
 
-const OUTER_GAP = 5;
+const OUTER_GAP = 7;
 
 function applyGaps(window) {
     if (!window || !window.normalWindow || window.move || window.resize || window.fullScreen) {
@@ -29,10 +29,10 @@ function applyGaps(window) {
     const atTop = Math.abs(t.y - area.y) <= 2;
     const atBottom = Math.abs((t.y + t.height) - (area.y + area.height)) <= 2;
 
-    const leftGap = atLeft ? OUTER_GAP : 3;
-    const rightGap = atRight ? OUTER_GAP : 2;
-    const topGap = atTop ? OUTER_GAP : 3;
-    const bottomGap = atBottom ? OUTER_GAP : 2;
+    const leftGap = atLeft ? OUTER_GAP : 4;
+    const rightGap = atRight ? OUTER_GAP : 3;
+    const topGap = atTop ? OUTER_GAP : 4;
+    const bottomGap = atBottom ? OUTER_GAP : 3;
 
     const newGeo = {
         x: Math.round(t.x + leftGap),

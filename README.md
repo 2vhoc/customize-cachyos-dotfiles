@@ -38,7 +38,7 @@ Chạy tự động sau khi áp theme để đảm bảo không bị ghi đè m�
 | Hiệu ứng đã tắt | `diminactive`, `maximize`, `magiclamp`, `glide` |
 | Blur (`Effect-blur` & `better_blur_dx`) | `BlurStrength=10`, `NoiseStrength=0`, `CornerRadius=5` |
 | Bo góc & viền cửa sổ | `Breeze` gốc Plasma 6.8, `BorderSize=None`, `OutlineOff`, `ShadowSmall` (`45`) |
-| Khoảng cách chia cửa sổ | `5px` (`quicktile-gaps-3px` + `[Tiling] padding=5`) |
+| Khoảng cách chia cửa sổ | `7px` (`quicktile-gaps-3px` + `[Tiling] padding=7`) |
 | Alt+Tab / Focus / Night Color | `coverswitch` (`HighlightWindows=true`), `FocusFollowsMouse` (`100ms`), `NightColor=4600K` |
 | Spectacle | Kéo vùng chụp → `Enter` tự lưu + copy clipboard + tự đóng |
 | KRunner (`Alt+Space`) | Nổi giữa màn hình, tắt các plugin thừa |
@@ -84,7 +84,7 @@ Trên CachyOS Plasma 6.8 mặc định có **2 thành phần tách biệt**:
 | `Ctrl+Alt+T` | Mở Ghostty |
 | `Alt+Space` | Mở KRunner (Spotlight) |
 | `Alt+Tab` | Cover Switch |
-| `Shift + Kéo cửa sổ` / Kéo cạnh | Chia màn hình (tự cách `5px`) |
+| `Shift + Kéo cửa sổ` / Kéo cạnh | Chia màn hình (tự cách `7px`) |
 | `Enter` (trong Spectacle) | Lưu ảnh + copy clipboard + tự đóng |
 
 ### Ghostty

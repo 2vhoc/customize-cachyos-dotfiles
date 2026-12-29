@@ -78,7 +78,7 @@ kwriteconfig6 --file "$KWINRC" --group org.kde.kdecoration2 --key BorderSize Non
 kwriteconfig6 --file "$KWINRC" --group org.kde.kdecoration2 --key ButtonsOnLeft ''
 kwriteconfig6 --file "$KWINRC" --group org.kde.kdecoration2 --key ButtonsOnRight IAX
 
-# Enforce 5px padding on any existing [Tiling][*][*] sections
+# Enforce 7px padding on any existing [Tiling][*][*] sections
 python3 - <<'PY'
 import os, re
 p = os.path.expanduser("~/.config/kwinrc")
@@ -92,15 +92,15 @@ if os.path.exists(p):
         first = part.splitlines()[0] if part.splitlines() else ""
         if first.startswith("[Tiling]["):
             if re.search(r"^padding=", part, re.M):
-                part = re.sub(r"^padding=.*$", "padding=5", part, flags=re.M)
+                part = re.sub(r"^padding=.*$", "padding=7", part, flags=re.M)
             else:
-                part = part.rstrip() + "\npadding=5\n\n"
+                part = part.rstrip() + "\npadding=7\n\n"
             updated += 1
         out.append(part)
     if updated:
         with open(p, "w", encoding="utf-8") as f:
             f.write("".join(out))
-        print(f"[*] Updated {updated} [Tiling] section(s) to padding=5.")
+        print(f"[*] Updated {updated} [Tiling] section(s) to padding=7.")
 PY
 
 echo "[OK] All KWin animation, blur, font, icon, and decoration settings applied."
