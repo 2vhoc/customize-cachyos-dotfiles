@@ -1,0 +1,9 @@
+[Common]
+OutlineIntensity=OutlineOff
+
+[Windeco]
+DrawBackgroundGradient=false
+DrawBorderOnMaximizedWindows=false
+DrawSizeGrip=false
+ShadowSize=ShadowSmall
+ShadowStrength=45

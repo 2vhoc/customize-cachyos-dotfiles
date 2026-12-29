@@ -1,0 +1,11 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "quicktile-gaps-3px",
+        "Name": "QuickTile Gaps 3px",
+        "Description": "Applies crisp 3px outer and inner gaps to quick-tiled windows",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

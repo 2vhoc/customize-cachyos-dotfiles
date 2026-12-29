@@ -1,0 +1,18 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Workstation"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Compact Polybar-style CPU, RAM, and Disk stats",
+        "Icon": "utilities-system-monitor",
+        "Id": "dev.workstation.polybarstats",
+        "License": "MIT",
+        "Name": "Polybar Stats",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

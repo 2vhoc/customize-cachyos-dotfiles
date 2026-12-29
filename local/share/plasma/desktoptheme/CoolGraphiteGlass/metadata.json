@@ -1,0 +1,10 @@
+{
+    "KPackageStructure": "Plasma/Theme",
+    "KPlugin": {
+        "Id": "CoolGraphiteGlass",
+        "Name": "Cool Graphite Glass",
+        "Description": "Borderless translucent Cool Graphite smoked glass Plasma style",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}

@@ -1,0 +1,16 @@
+[General]
+autoSaveImage=true
+clipboardGroup=PostScreenshotCopyImage
+rememberSelectionRect=Never
+showMagnifier=ShowMagnifierNever
+
+[GuiConfig]
+captureMode=0
+captureOnClick=false
+quitAfterSaveCopyExport=true
+
+[ImageSave]
+translatedScreenshotsFolder=Screenshots
+
+[VideoSave]
+translatedScreencastsFolder=Screencasts
